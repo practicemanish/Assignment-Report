@@ -1,0 +1,17 @@
+{
+  "name": "date-dictionary-solution",
+  "version": "1.0.0",
+  "description": "Frontend internship assignment - Date dictionary transformation",
+  "main": "solution.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": ["javascript", "frontend", "internship", "dates", "dictionary"],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
